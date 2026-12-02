@@ -12,7 +12,7 @@
   "dependencies": {
     "@tabler/core": "^1.6.0",
     "@tabler/icons-vue": "^3.48.0",
-    "@tabler/icons-webfont": "^3.48.0",
+    "@tabler/icons-webfont": "^3.55.0",
     "apexcharts": "^7.6.0",
     "axios": "^1.20.0",
     "cytoscape": "^3.34.3",
