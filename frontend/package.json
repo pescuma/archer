@@ -14,7 +14,7 @@
     "@tabler/icons-vue": "^3.48.0",
     "@tabler/icons-webfont": "^3.55.0",
     "apexcharts": "^7.6.0",
-    "axios": "^1.20.0",
+    "axios": "^1.22.0",
     "cytoscape": "^3.34.3",
     "cytoscape-dagre": "^4.0.1",
     "cytoscape-node-html-label": "^1.2.2",
